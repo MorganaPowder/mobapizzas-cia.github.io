@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moba Pizzas - Cardápio Rústico</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Homemade+Apple&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            
+                <img src="img/logo1.jpg" alt="Logo Moba Pizzas" border-radius="200px" width="150px" height="150px" object-fit="cover">
+                
+            <h1>Moba Pizzas</h1>
+            <nav>
+                <ul>
+                    <li><a href="#pizzas">Pizzas</a></li>
+                    <li><a href="#bebidas">Bebidas</a></li>
+                    <li><a href="#sobremesas">Sobremesas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="menu">
+         
+            <h2>Nosso Cardápio</h2>
+
+            <div id="pizzas" class="menu-category">
+                <h3>Pizzas</h3>
+                <div class="items-grid" id="pizza-items">
+                    </div>
+            </div>
+
+            <div id="bebidas" class="menu-category">
+                <h3>Bebidas</h3>
+                <div class="items-grid" id="drink-items">
+                    </div>
+            </div>
+
+            <div id="sobremesas" class="menu-category">
+                <h3>Sobremesas</h3>
+                <div class="items-grid" id="dessert-items">
+                    </div>
+            </div>
+        </section>
+
+        <aside id="cart-section">
+            <h2>Seu Pedido</h2>
+            <div id="cart-items">
+                <p id="empty-cart-message">Seu carrinho está vazio.</p>
+            </div>
+            <div class="cart-summary">
+                <p>Total: R$ <span id="cart-total">0.00</span></p>
+                <button id="checkout-button" class="btn primary-btn" disabled>Finalizar Pedido</button>
+                <button id="clear-cart-button" class="btn secondary-btn" disabled>Limpar Carrinho</button>
+            </div>
+        </aside>
+    </main>
+  
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Moba Massas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

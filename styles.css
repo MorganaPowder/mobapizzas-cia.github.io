@@ -1,0 +1,342 @@
+/* Variáveis para cores rústicas */
+:root {
+    --primary-color: #8B4513; /* Marrom rústico */
+    --secondary-color: #A0522D; /* Marrom claro */
+    --accent-color: #D2691E; /* Laranja queimado */
+    --text-color: #362A1F; /* Marrom escuro para texto */
+    --background-color: #F5DEB3; /* Creme claro */
+    --border-color: #5A2E00; /* Marrom muito escuro */
+    --white: #FFFFFF;
+    --light-grey: #F0F0F0;
+}
+
+/* Estilos gerais e fontes */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png'); /* Exemplo de textura de madeira */
+    background-repeat: repeat;
+    background-size: 200px 200px;
+}
+
+header{
+    text-align: center;
+}
+.logo img {
+    height: 150px;
+    width: auto;
+    border-radius: 50%;
+
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    font-family: 'Permanent Marker', cursive; /* Fonte para títulos */
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+h1 { font-size: 3em; }
+h2 { font-size: 2.5em; }
+h3 { font-size: 1.8em; }
+
+p {
+    font-family: 'Homemade Apple', cursive; /* Fonte para parágrafos, ajustável */
+    font-size: 1.1em;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1em 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    border-bottom: 3px solid var(--border-color);
+}
+
+header h1 {
+    color: var(--white);
+    margin: 0;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: center;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Main Content */
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr; /* Colunas para menu e carrinho */
+    gap: 30px;
+    padding: 30px 0;
+}
+
+#menu {
+    background-color: var(--light-grey);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border: 2px solid var(--border-color);
+}
+
+.menu-category {
+    margin-bottom: 40px;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.menu-item {
+    background-color: var(--white);
+    border: 1px solid var(--secondary-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.menu-item img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border: 1px solid var(--light-grey);
+}
+
+.menu-item h4 {
+    font-family: 'Permanent Marker', cursive;
+    color: var(--accent-color);
+    margin: 10px 0;
+    font-size: 1.4em;
+}
+
+.menu-item p.description {
+    font-family: Arial, sans-serif; /* Texto normal para descrições */
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 10px;
+    min-height: 40px; /* Para manter o tamanho consistente */
+}
+
+.menu-item p.price {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 1.5em;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.primary-btn {
+    background-color: var(--accent-color);
+    color: var(--white);
+}
+
+.primary-btn:hover {
+    background-color: #C25B1D;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.secondary-btn:hover {
+    background-color: #8C4726;
+    transform: translateY(-2px);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Carrinho */
+#cart-section {
+    background-color: var(--light-grey);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border: 2px solid var(--border-color);
+    position: sticky;
+    top: 20px; /* Mantém o carrinho visível ao rolar */
+    height: fit-content;
+}
+
+#cart-section h2 {
+    color: var(--accent-color);
+}
+
+#cart-items {
+    min-height: 100px; /* Garante um espaço para o carrinho */
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--secondary-color);
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item .item-info {
+    flex-grow: 1;
+}
+
+.cart-item .item-info h5 {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 1.1em;
+    color: var(--text-color);
+}
+
+.cart-item .item-info p {
+    margin: 5px 0 0;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.cart-item .quantity-controls {
+    display: flex;
+    align-items: center;
+}
+
+.quantity-controls button {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 3px;
+    width: 25px;
+    height: 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.quantity-controls button:hover {
+    background-color: var(--primary-color);
+}
+
+.quantity-controls span {
+    margin: 0 8px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.cart-summary {
+    border-top: 2px solid var(--primary-color);
+    padding-top: 15px;
+    text-align: right;
+}
+
+.cart-summary p {
+    font-size: 1.4em;
+    font-family: 'Permanent Marker', cursive;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.cart-summary button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+#empty-cart-message {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    padding: 20px 0;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5em 0;
+    margin-top: 30px;
+    border-top: 3px solid var(--border-color);
+}
+
+footer p {
+    margin: 0;
+    font-family: Arial, sans-serif; /* Fonte normal para o footer */
+    font-size: 0.9em;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr; /* Em telas menores, o carrinho vai abaixo */
+    }
+
+    #cart-section {
+        position: static;
+        width: auto;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
